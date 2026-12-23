@@ -393,7 +393,8 @@
   .foot-note a{font-weight:700}
 
   /* ホーム画面へ戻るリンク（左下隅に小さく固定。毎日更新・再公開でも削除しない。
-     公開ページ muse.ai/s/... で開かれたときだけ、head内の判定スクリプトが
+     公開ページ（muse.ai/s/... の公開リンク、または GitHub Pages の
+     *.github.io ドメイン）で開かれたときだけ、head内の判定スクリプトが
      htmlに is-public-share を付けて非表示にする。判定スクリプトとこの規則も削除しない） */
   html.is-public-share .app-back{display:none !important}
   .app-back{
@@ -464,13 +465,26 @@
   }
 </style>
 <script>
-/* 公開ページ判定（毎日更新・再公開でも削除しない）:
-   公開リンク muse.ai/s/<id>/<token> で開かれたときだけ、ホームリンク
-   （.app-back）を非表示にする。自分でスペースを開いたとき（内部ゲートウェイ
-   経由のiframe等）は従来どおり表示する。表示前に判定してちらつきを防ぐため
-   head内で実行する。判定材料は 自ページのURL / リファラ / 親ページのURL
-   （読める場合のみ）で、ホスト名とパスの両方で確認する。 */
+/* 公開ページ判定（毎日更新・再公開・GitHub Pages への書き出しでも削除しない）:
+   次のどちらかで開かれたときだけ、ホームリンク（.app-back）を非表示にする。
+   (1) 公開リンク muse.ai/s/<id>/<token>
+   (2) GitHub Pages（ホスト名が github.io または *.github.io。
+       例: oborozamurai.github.io/data-breach-tracker/）
+   自分でスペースを開いたとき（内部ゲートウェイ経由のiframe等）は従来どおり
+   表示する。表示前に判定してちらつきを防ぐため head内で実行する。
+   判定材料は 自ページのURL / リファラ / 親ページのURL（読める場合のみ）で、
+   ホスト名（と公開リンクの場合はパス）で確認する。GitHub Pages 判定は
+   自ページ／親ページのホスト名だけに使い、リファラには使わない
+   （github.io 上のページからスペースを開いた場合に誤って隠さないため）。 */
 (function(){
+  function hostnameOf(u){
+    if(!u) return "";
+    try{
+      return new URL(u).hostname.toLowerCase();
+    }catch(e){
+      return "";
+    }
+  }
   function isPublicShareUrl(u){
     if(!u) return false;
     try{
@@ -485,11 +499,17 @@
       return false;
     }
   }
+  function isGitHubPagesUrl(u){
+    var host = hostnameOf(u);
+    return host === "github.io" || host.slice(-10) === ".github.io";
+  }
   var isPublic = isPublicShareUrl(window.location.href)
-    || isPublicShareUrl(document.referrer);
+    || isPublicShareUrl(document.referrer)
+    || isGitHubPagesUrl(window.location.href);
   if(!isPublic && window.top && window.top !== window){
     try{
-      isPublic = isPublicShareUrl(window.top.location.href);
+      isPublic = isPublicShareUrl(window.top.location.href)
+        || isGitHubPagesUrl(window.top.location.href);
     }catch(e){ /* 親ページが別オリジンの場合は読めないので無視 */ }
   }
   if(!isPublic && /^\/s\/[^\/]+\/[^\/]+/.test(window.location.pathname)){
@@ -605,7 +625,8 @@
 </div>
 
 <!-- ホーム画面へ戻るリンク：毎日更新・再公開でも削除しない。
-     公開ページ（muse.ai/s/...）では head 内の判定スクリプトが自動で非表示にする -->
+     公開ページ（muse.ai/s/... の公開リンク、または GitHub Pages の
+     *.github.io ドメイン）では head 内の判定スクリプトが自動で非表示にする -->
 <nav class="app-back" aria-label="ホーム画面へ戻る">
   <a class="app-back-main" href="../mao-homuhua-mian-2/">← ホーム</a>
   <a class="app-back-phone" href="hatch://s/mao-homuhua-mian-2">スマホ用</a>
