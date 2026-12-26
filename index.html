@@ -531,17 +531,17 @@
       <div class="head-top">
         <div>
           <h1>Data Breach Tracker</h1>
-          <p class="head-sub">2026年8月1日から12月25日までに第一報が公表された、国内の情報漏洩・漏洩のおそれの事例を、発表されている件数の多い順にまとめています。同一の基盤・委託先への攻撃は原則として1件に統合し、件数は2026年12月25日時点の最新公表値に更新しています。各行の「全文を表示」から漏洩内容の詳細を確認できます。</p>
+          <p class="head-sub">2026年8月1日から12月26日までに第一報が公表された、国内の情報漏洩・漏洩のおそれの事例を、発表されている件数の多い順にまとめています。同一の基盤・委託先への攻撃は原則として1件に統合し、件数は2026年12月26日時点の最新公表値に更新しています。各行の「全文を表示」から漏洩内容の詳細を確認できます。</p>
         </div>
         <div class="meta-card" aria-label="最終更新日">
           <div class="label">最終更新日</div>
-          <div class="value">2026年12月26日</div>
-          <div class="sub">2026-12-26 時点の公表情報</div>
+          <div class="value">2026年12月27日</div>
+          <div class="sub">2026-12-27 時点の公表情報</div>
         </div>
       </div>
       <div class="stats" aria-label="概要">
-        <span class="stat"><span class="dot" aria-hidden="true"></span>掲載件数 <strong id="statTotal">877件</strong></span>
-        <span class="stat">対象期間 <strong>2026年8月1日 〜 2026年12月25日発表分（第一報）</strong></span>
+        <span class="stat"><span class="dot" aria-hidden="true"></span>掲載件数 <strong id="statTotal">892件</strong></span>
+        <span class="stat">対象期間 <strong>2026年8月1日 〜 2026年12月26日発表分（第一報）</strong></span>
         <span class="stat">並び順（初期） <strong>漏洩件数 多い順</strong></span>
       </div>
     </div>
@@ -576,10 +576,10 @@
     <div class="certainty-legend">
       <p class="certainty-title">件数の確度区分</p>
       <ul class="certainty-list">
-        <li><span class="certainty-chip cert-confirmed">確定</span><span><span class="certainty-count" id="certCountConfirmed">366件</span>漏えい件数として確定・確認済みとして公表された件数</span></li>
-        <li><span class="certainty-chip cert-possible">漏えいの可能性</span><span><span class="certainty-count" id="certCountPossible">352件</span>漏えいした可能性・おそれとして公表された件数</span></li>
+        <li><span class="certainty-chip cert-confirmed">確定</span><span><span class="certainty-count" id="certCountConfirmed">373件</span>漏えい件数として確定・確認済みとして公表された件数</span></li>
+        <li><span class="certainty-chip cert-possible">漏えいの可能性</span><span><span class="certainty-count" id="certCountPossible">361件</span>漏えいした可能性・おそれとして公表された件数</span></li>
         <li><span class="certainty-chip cert-total">調査対象総数</span><span><span class="certainty-count" id="certCountTotal">2件</span>調査対象データの総数で、漏えい件数ではない</span></li>
-        <li><span class="certainty-chip cert-unknown">要確認</span><span><span class="certainty-count" id="certCountUnknown">157件</span>最大値のみ・件数不明など、出典の表現から確度を判断できないもの</span></li>
+        <li><span class="certainty-chip cert-unknown">要確認</span><span><span class="certainty-count" id="certCountUnknown">156件</span>最大値のみ・件数不明など、出典の表現から確度を判断できないもの</span></li>
       </ul>
     </div>
     <button type="button" class="certainty-toggle" id="confirmedOnlyBtn" aria-pressed="false">確定件数だけ表示<span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span></button>
@@ -619,8 +619,8 @@
   </div>
 
   <div class="foot-note">
-    <span>出典は各行のリンク先です。集計源経由の行は、その集計ページ（各社の公式発表へのリンクを含む）を出典としています。件数・期間は2026年12月25日時点の公表内容で、その後の続報で変わる場合があります。</span>
-    <span>最終更新：2026-12-26</span>
+    <span>出典は各行のリンク先です。集計源経由の行は、その集計ページ（各社の公式発表へのリンクを含む）を出典としています。件数・期間は2026年12月26日時点の公表内容で、その後の続報で変わる場合があります。</span>
+    <span>最終更新：2026-12-27</span>
   </div>
 </div>
 
@@ -1265,6 +1265,21 @@ var DATA = [
   "host": "みんかぶ"
  },
  {
+  "id": 886,
+  "company": "イケア・ジャパン",
+  "service": "IKEA Family（商品レビュー管理委託先経由）",
+  "countText": "約288万人分（漏えいした可能性）",
+  "countNote": "",
+  "countNum": 2880000,
+  "content": "2024年8月31日以前に商品レビューをメールで依頼したIKEA Family会員の氏名またはニックネーム・メールアドレス・レビュー依頼商品の注文情報。商品レビュー管理委託先への不正アクセス。住所・電話番号・生年月日・パスワード・クレジットカード情報は含まれない",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "不明",
+  "url": "https://www.nikkei.com/article/DGXZQOUC25CD60V21C26A2000000/",
+  "host": "日本経済新聞"
+ },
+ {
   "id": 829,
   "company": "フジッコ",
   "service": "通信販売サイト",
@@ -1278,6 +1293,21 @@ var DATA = [
   "period": "2026/12/20にデータベース操作",
   "url": "https://www.fujicco.co.jp/upload/pr_261225.pdf",
   "host": "フジッコ（公式）"
+ },
+ {
+  "id": 887,
+  "company": "USAEL",
+  "service": "旅行会社向け予約・販売・管理システム「TRIPHOO」",
+  "countText": "旅行予約情報約170万件＋顧客登録情報約65万件（漏えいしたおそれ。ほかに旅行会社担当者780人分）",
+  "countNote": "",
+  "countNum": 2350780,
+  "content": "予約情報（氏名・予約番号・旅行先・日程、主に帰着日2023年1月1日以降）と顧客登録情報（氏名・生年月日・性別・住所・国籍・パスポート番号・電話番号・メールアドレス）。プログラムの脆弱性を悪用した不正アクセス。クレジットカード等の決済情報は保管なし。外部流出の事実自体は未確認",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "不正アクセスの痕跡は2026/12/2が最古、12/6検知",
+  "url": "https://www.nikkei.com/article/DGXZQOUC262400W6A221C2000000/",
+  "host": "日本経済新聞"
  },
  {
   "id": 830,
@@ -1415,6 +1445,21 @@ var DATA = [
   "host": "エディオン（公式）"
  },
  {
+  "id": 888,
+  "company": "フジッコ",
+  "service": "公式ホームページ",
+  "countText": "約91,611人（漏えいしたおそれ。ブログコメント投稿者は人数確認中で含まれない）",
+  "countNote": "",
+  "countNum": 91611,
+  "content": "2014年11月〜2020年11月にホームページからキャンペーン等に応募・投票した人の氏名・住所・電話番号・メールアドレス等、ブログコメント投稿者のニックネーム・メールアドレス・IPアドレス、社内検定受検者の氏名・社員番号・検定ログイン用パスワード等。外部委託管理のホームページの脆弱性を悪用した不正アクセス（2026/12/14）。同日公表の通信販売サイトの事案とは別件",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/14に不正アクセス",
+  "url": "https://www.fujicco.co.jp/upload/pr_261225_2.pdf",
+  "host": "フジッコ（公式）"
+ },
+ {
   "id": 866,
   "company": "パンジョ",
   "service": "ポイントサービス「パンジョポイント」",
@@ -1520,6 +1565,21 @@ var DATA = [
   "host": "埼玉県（公式）"
  },
  {
+  "id": 883,
+  "company": "射水ケーブルネットワーク",
+  "service": "自社保有・運営サーバー",
+  "countText": "契約者32,905件（外部に流出。一部のクレジットカード情報・口座情報・メールアドレスも第三者に閲覧されたがその件数は未公表）",
+  "countNote": "",
+  "countNum": 32905,
+  "content": "射水市・高岡市牧野地区の契約者の氏名・電話番号・住所・性別・生年月日が外部に流出。自社サーバーへの不正アクセス",
+  "date": "2026-12-26",
+  "dateLabel": "2026-12-26",
+  "dateNote": "",
+  "period": "不明",
+  "url": "https://www.fnn.jp/articles/-/1179494",
+  "host": "FNNプライムオンライン"
+ },
+ {
   "id": 838,
   "company": "大野城市",
   "service": "物価高騰対策電子商品券等給付事業＋子どもの見守りシステムQottaby（佐川急便経由）",
@@ -1548,6 +1608,21 @@ var DATA = [
   "period": "2026/12/20確認",
   "url": "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
   "host": "住友生命（公式）"
+ },
+ {
+  "id": 875,
+  "company": "OLTA",
+  "service": "OLTAクラウドファクタリング・INVOY",
+  "countText": "27,165のお客様（本人確認書類7／マイナンバー6／ご提出書類375／企業・顧客情報等3,683／メールアドレス23,094。両サービス利用者は重複して含まれる場合がある）",
+  "countNote": "",
+  "countNum": 27165,
+  "content": "運転免許証画像、マイナンバー（確定申告書）、入出金明細・決算書・請求書、会社名・代表者名・住所・電話・金融機関名・口座番号・取引先名、メールアドレス等。ファイル保管先への不正アクセス（一時アクセス権限の設定不備を悪用）。2026年12月23日の第三報で対象が拡大し、メールアドレス23,094件を含む27,165のお客様が対象となった",
+  "date": "2026-12-21",
+  "dateLabel": "2026-12-21",
+  "dateNote": "",
+  "period": "2026/12/19〜20",
+  "url": "https://corp.olta.co.jp/information/2026-1223",
+  "host": "OLTA（公式）"
  },
  {
   "id": 837,
@@ -1593,6 +1668,21 @@ var DATA = [
   "period": "不明（12/22に提供元から連絡）",
   "url": "https://www.town.yoro.gifu.jp/tourism/learning/1003879.html",
   "host": "養老町（公式）"
+ },
+ {
+  "id": 889,
+  "company": "シャープ",
+  "service": "公式通販「COCORO STORE」（佐川急便「お荷物問い合わせサービス」経由）",
+  "countText": "最大17,269件（流出した可能性）",
+  "countNote": "",
+  "countNum": 17269,
+  "content": "2026年6月21日〜9月30日に佐川急便で配送した荷物の送り状に記載された依頼主・届け先の氏名・住所・電話番号。佐川急便「お荷物問い合わせサービス」への不正アクセス波及。クレジットカード情報・パスワードは含まれない",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "対象送り状は2026/6/21〜9/30配送分",
+  "url": "https://corporate.jp.sharp/info/notices/261225-a.html",
+  "host": "シャープ（公式）"
  },
  {
   "id": 861,
@@ -7040,6 +7130,21 @@ var DATA = [
   "host": "ワークスアプリケーションズ（公式）"
  },
  {
+  "id": 593,
+  "company": "ニッセン",
+  "service": "ニッセンオンライン",
+  "countText": "合計10,012名（今後の調査で変動の可能性あり。内訳4,670名／2,851名／2,491名）",
+  "countNote": "",
+  "countNum": 10012,
+  "content": "通販サイトへの不正アクセス。マイページ会員情報（氏名・住所・電話・生年月日・メール・クレジットカード情報の一部＝番号上6桁・下2桁・有効期限・名義）、訪問者ID、アプリの一部認証トークン",
+  "date": "2026-12-09",
+  "dateLabel": "2026-12-09",
+  "dateNote": "",
+  "period": "2026/11/26〜12/8にログイン状態で閲覧した利用者の一部",
+  "url": "https://www.nissen.co.jp/oshirase/261208/",
+  "host": "ニッセン（公式）"
+ },
+ {
   "id": 543,
   "company": "アニメイト",
   "service": "アニメイト通販",
@@ -7833,21 +7938,6 @@ var DATA = [
   "period": "2026/12/12 7:21〜（不正アクセス開始、同日14:37にサービス停止）",
   "url": "https://cultive.co.jp/archives/12926",
   "host": "カルティブ（公式）"
- },
- {
-  "id": 875,
-  "company": "OLTA",
-  "service": "OLTAクラウドファクタリング・INVOY",
-  "countText": "4,713のお客様（本人確認書類7／マイナンバー6／提出書類376／企業・顧客情報等4,324）",
-  "countNote": "",
-  "countNum": 4713,
-  "content": "運転免許証画像、マイナンバー（確定申告書）、入出金明細・決算書・請求書、会社名・代表者名・住所・電話・金融機関名・口座番号・取引先名等。ファイル保管先への不正アクセス（一時アクセス権限の設定不備を悪用）",
-  "date": "2026-12-21",
-  "dateLabel": "2026-12-21",
-  "dateNote": "",
-  "period": "2026/12/19〜20",
-  "url": "https://corp.olta.co.jp/information/2026-1222",
-  "host": "OLTA（公式）"
  },
  {
   "id": 32,
@@ -8750,6 +8840,36 @@ var DATA = [
   "host": "ウェステリア特集"
  },
  {
+  "id": 895,
+  "company": "日本トレカセンター",
+  "service": "ネットオリパ「日本トレカセンター」",
+  "countText": "1,638件（閲覧された可能性）",
+  "countNote": "",
+  "countNum": 1638,
+  "content": "メールアドレス・ニックネーム・配送先氏名・住所・電話番号・本人確認登録の氏名・住所・生年月日等。会員情報の認証に関わるシステムの脆弱性悪用。クレジットカード番号は非保持",
+  "date": "2026-12-22",
+  "dateLabel": "2026-12-22",
+  "dateNote": "",
+  "period": "不明（2026/12/13に不正アクセスを確認）",
+  "url": "https://japan-toreca.com/news/406",
+  "host": "日本トレカセンター（公式）"
+ },
+ {
+  "id": 890,
+  "company": "Fast Fitness Japan",
+  "service": "エニタイムフィットネス（マインドフリー「GEPPY」フォーム作成サービス経由）",
+  "countText": "合計1,635名（漏洩）",
+  "countNote": "",
+  "countNum": 1635,
+  "content": "イベント応募アンケート・カンファレンス申込みの氏名・メールアドレス・電話番号・LINE識別情報等。GEPPYフォーム作成サービスの認証機能脆弱性悪用により2026/12/13〜14にデータが取得された",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://www.anytimefitness.co.jp/news_202612_1/",
+  "host": "エニタイムフィットネス（公式）"
+ },
+ {
   "id": 89,
   "company": "ちばぎん商店",
   "service": "子会社サイト",
@@ -8840,6 +8960,21 @@ var DATA = [
   "host": "弥生（公式）"
  },
  {
+  "id": 891,
+  "company": "TISI",
+  "service": "AIチャットボット作成サービス「Dialog Play」",
+  "countText": "約1,500件（流出件数は調査中、約1,500件と想定）",
+  "countNote": "",
+  "countNum": 1500,
+  "content": "導入企業・団体のログイン情報、外部システム連携用認証情報、チャットボットと利用者の会話履歴の一部（利用者個人情報を含む場合あり）。不正アクセスを2026/12/18に検知しサービス停止",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "不明（検知は2026/12/18）",
+  "url": "https://www.nikkei.com/article/DGXZQOUC188I50Y6A211C2000000/",
+  "host": "日本経済新聞"
+ },
+ {
   "id": 112,
   "company": "イープラス",
   "service": "払戻し申請システム",
@@ -8853,6 +8988,21 @@ var DATA = [
   "period": "不明",
   "url": "https://westeria.jp/security-incidents/guide/breach-wave-2026-autumn/",
   "host": "ウェステリア特集"
+ },
+ {
+  "id": 892,
+  "company": "台東区立図書館",
+  "service": "蔵書検索システム「WebOPAC」",
+  "countText": "最大1,456名分（漏洩した可能性）",
+  "countNote": "",
+  "countNum": 1456,
+  "content": "利用券番号・氏名・生年月日・住所・電話番号・メールアドレス・貸出中資料・予約情報等。パスワード入力を大量に繰り返す不正ログイン試行で一部ログインが成功し利用者ページが閲覧された",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/20 02:00頃〜12/21 08:23頃",
+  "url": "https://www.city.taito.lg.jp/library/news/lib_news/kyoutsu/2026fuseiakusesu.html",
+  "host": "台東区（公式）"
  },
  {
   "id": 62,
@@ -9048,6 +9198,21 @@ var DATA = [
   "period": "不明",
   "url": "https://www.city.misato.lg.jp/soshiki/kikakuseisakubu/johoseisaku/johoinfo/13882.html",
   "host": "三郷市（公式）"
+ },
+ {
+  "id": 893,
+  "company": "富山県",
+  "service": "富山県道路維持管理クラウドサービス（提供：NiX JAPAN）",
+  "countText": "1,006件分（漏えい、またはおそれ。同一人物の重複あり）",
+  "countNote": "",
+  "countNum": 1006,
+  "content": "県職員を含む道路維持管理関係者の氏名・メールアドレス・所属・パスワード（ハッシュ化）等。提供事業者の管理システムへの不正アクセスでログイン用データベースのバックアップが取得された",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/22",
+  "url": "https://www.pref.toyama.jp/1501/hodo/20261225_izikannrishisutemu_jyouhourouei.html",
+  "host": "富山県（公式）"
  },
  {
   "id": 393,
@@ -9995,6 +10160,21 @@ var DATA = [
   "host": "ウェステリア特集 ほか"
  },
  {
+  "id": 897,
+  "company": "日産証券",
+  "service": "商品デリバティブ取引基幹業務システム「COMTRADE」（外部委託先・トレードビジョン）",
+  "countText": "対象顧客合計93名、漏洩した注文情報合計172件",
+  "countNote": "",
+  "countNum": 172,
+  "content": "部支店コード・お客様コード・お客様名・注文情報（商品、売買区分、枚数、指値等の値段）。管理者用プログラムの脆弱性を突いた不正アクセス",
+  "date": "2026-11-27",
+  "dateLabel": "2026-11-27",
+  "dateNote": "",
+  "period": "2026/11/25 21:04",
+  "url": "https://www.release.tdnet.info/inbs/140120261127587800.pdf",
+  "host": "適時開示（TDnet）"
+ },
+ {
   "id": 68,
   "company": "さくらさくみらい",
   "service": "委託先クラウド",
@@ -10775,6 +10955,36 @@ var DATA = [
   "host": "innovaTopia 8月一覧"
  },
  {
+  "id": 885,
+  "company": "三重県",
+  "service": "障害福祉従事者処遇改善支援事業費補助金（審査業務委託先・名鉄観光サービス三重支店のWEBシステム経由）",
+  "countText": "法人3社分（漏えい確認）",
+  "countNote": "",
+  "countNum": 3,
+  "content": "補助金申請法人の法人名・所在地・代表者名・電話番号・メールアドレス・補助金の申請額および実績報告額。委託先が管理するWEBシステムへの不正アクセス",
+  "date": "2026-12-26",
+  "dateLabel": "2026-12-26",
+  "dateNote": "",
+  "period": "不明",
+  "url": "https://www.pref.mie.lg.jp/TOPICS/m0324000284.htm",
+  "host": "三重県（公式）"
+ },
+ {
+  "id": 896,
+  "company": "新潟市",
+  "service": "市急患診療センター（調剤業務）",
+  "countText": "2件",
+  "countNote": "",
+  "countNum": 2,
+  "content": "調剤業務での誤りにより、氏名が記載された薬剤を別の患者に交付するなど個人情報が漏えいする事案が2件発生。健康被害なし",
+  "date": "2026-12-23",
+  "dateLabel": "2026-12-23",
+  "dateNote": "",
+  "period": "1件は2026年10月中旬、もう1件は不明",
+  "url": "https://www.47news.jp/15422983.html",
+  "host": "47NEWS"
+ },
+ {
   "id": 435,
   "company": "松江市",
   "service": "市税滞納管理",
@@ -11493,21 +11703,6 @@ var DATA = [
   "period": "2026年12月4日23時頃〜12月5日未明",
   "url": "https://www.fnn.jp/articles/-/1167872",
   "host": "FNNプライムオンライン"
- },
- {
-  "id": 593,
-  "company": "ニッセン",
-  "service": "ニッセンオンライン",
-  "countText": "件数調査中",
-  "countNote": "",
-  "countNum": 0,
-  "content": "通販サイトへの不正アクセス。マイページ会員情報（氏名・住所・電話・生年月日・メール・クレジットカード情報の一部＝番号上6桁・下2桁・有効期限・名義）、訪問者ID、アプリの一部認証トークン",
-  "date": "2026-12-09",
-  "dateLabel": "2026-12-09",
-  "dateNote": "",
-  "period": "2026/11/26〜12/8にログイン状態で閲覧した利用者の一部",
-  "url": "https://www.nissen.co.jp/oshirase/261208/",
-  "host": "ニッセン（公式）"
  },
  {
   "id": 531,
@@ -13788,8 +13983,38 @@ var DATA = [
   "period": "不明（12/16検知・全システム緊急停止）",
   "url": "https://www.holdings.toppan.com/ja/info/toppan_info20261224.pdf",
   "host": "TOPPANホールディングス（公式）"
+ },
+ {
+  "id": 884,
+  "company": "インターメスティック",
+  "service": "Zoff（佐川急便「お荷物問い合わせサービス」経由）",
+  "countText": "件数未公表（流出した可能性）",
+  "countNote": "",
+  "countNum": 0,
+  "content": "2026年6月21日〜9月30日に佐川急便へ配送委託した荷物の送り状データの氏名・住所・電話番号が流出した可能性。配送委託先・佐川急便への不正アクセス。クレジットカード情報・パスワード・手書き送り状は対象外",
+  "date": "2026-12-26",
+  "dateLabel": "2026-12-26",
+  "dateNote": "",
+  "period": "対象送り状は2026/6/21〜9/30配送分",
+  "url": "https://www.nikkei.com/article/DGXZQOUC260UC0W6A221C2000000/",
+  "host": "日本経済新聞"
+ },
+ {
+  "id": 894,
+  "company": "幼児活動研究会",
+  "service": "顧客向けWebサイト「COSMONET」",
+  "countText": "件数未公表（流出の可能性を否定できない）",
+  "countNote": "",
+  "countNum": 0,
+  "content": "Webサーバーソフトウェアの脆弱性を悪用したとみられる攻撃リクエストを2026/12/9〜14に確認しサイトを緊急停止。攻撃成功・システム侵害を直接示す痕跡は確認されなかったが、情報外部流出の可能性を完全に否定できない。12/17公表のホームページ改ざん事案とは別件",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "攻撃リクエスト期間2026/12/9〜12/14、実際の漏洩有無・期間は不明",
+  "url": "https://www.release.tdnet.info/inbs/140120261225504099.pdf",
+  "host": "適時開示（TDnet）"
  }
-];;
+];;;;
 
 /* ============================================================
    件数の確度区分（毎日更新・再公開でも削除しない）
