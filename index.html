@@ -531,17 +531,17 @@
       <div class="head-top">
         <div>
           <h1>Data Breach Tracker</h1>
-          <p class="head-sub">2026年8月1日から12月26日までに第一報が公表された、国内の情報漏洩・漏洩のおそれの事例を、発表されている件数の多い順にまとめています。同一の基盤・委託先への攻撃は原則として1件に統合し、件数は2026年12月26日時点の最新公表値に更新しています。各行の「全文を表示」から漏洩内容の詳細を確認できます。</p>
+          <p class="head-sub">2026年8月1日から12月27日までに第一報が公表された、国内の情報漏洩・漏洩のおそれの事例を、発表されている件数の多い順にまとめています。同一の基盤・委託先への攻撃は原則として1件に統合し、件数は2026年12月27日時点の最新公表値に更新しています。各行の「全文を表示」から漏洩内容の詳細を確認できます。</p>
         </div>
         <div class="meta-card" aria-label="最終更新日">
           <div class="label">最終更新日</div>
-          <div class="value">2026年12月27日</div>
-          <div class="sub">2026-12-27 時点の公表情報</div>
+          <div class="value">2026年12月28日</div>
+          <div class="sub">2026-12-28 時点の公表情報</div>
         </div>
       </div>
       <div class="stats" aria-label="概要">
-        <span class="stat"><span class="dot" aria-hidden="true"></span>掲載件数 <strong id="statTotal">892件</strong></span>
-        <span class="stat">対象期間 <strong>2026年8月1日 〜 2026年12月26日発表分（第一報）</strong></span>
+        <span class="stat"><span class="dot" aria-hidden="true"></span>掲載件数 <strong id="statTotal">923件</strong></span>
+        <span class="stat">対象期間 <strong>2026年8月1日 〜 2026年12月27日発表分（第一報）</strong></span>
         <span class="stat">並び順（初期） <strong>漏洩件数 多い順</strong></span>
       </div>
     </div>
@@ -576,10 +576,10 @@
     <div class="certainty-legend">
       <p class="certainty-title">件数の確度区分</p>
       <ul class="certainty-list">
-        <li><span class="certainty-chip cert-confirmed">確定</span><span><span class="certainty-count" id="certCountConfirmed">373件</span>漏えい件数として確定・確認済みとして公表された件数</span></li>
-        <li><span class="certainty-chip cert-possible">漏えいの可能性</span><span><span class="certainty-count" id="certCountPossible">361件</span>漏えいした可能性・おそれとして公表された件数</span></li>
+        <li><span class="certainty-chip cert-confirmed">確定</span><span><span class="certainty-count" id="certCountConfirmed">388件</span>漏えい件数として確定・確認済みとして公表された件数</span></li>
+        <li><span class="certainty-chip cert-possible">漏えいの可能性</span><span><span class="certainty-count" id="certCountPossible">367件</span>漏えいした可能性・おそれとして公表された件数</span></li>
         <li><span class="certainty-chip cert-total">調査対象総数</span><span><span class="certainty-count" id="certCountTotal">2件</span>調査対象データの総数で、漏えい件数ではない</span></li>
-        <li><span class="certainty-chip cert-unknown">要確認</span><span><span class="certainty-count" id="certCountUnknown">156件</span>最大値のみ・件数不明など、出典の表現から確度を判断できないもの</span></li>
+        <li><span class="certainty-chip cert-unknown">要確認</span><span><span class="certainty-count" id="certCountUnknown">166件</span>最大値のみ・件数不明など、出典の表現から確度を判断できないもの</span></li>
       </ul>
     </div>
     <button type="button" class="certainty-toggle" id="confirmedOnlyBtn" aria-pressed="false">確定件数だけ表示<span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span></button>
@@ -619,8 +619,8 @@
   </div>
 
   <div class="foot-note">
-    <span>出典は各行のリンク先です。集計源経由の行は、その集計ページ（各社の公式発表へのリンクを含む）を出典としています。件数・期間は2026年12月26日時点の公表内容で、その後の続報で変わる場合があります。</span>
-    <span>最終更新：2026-12-27</span>
+    <span>出典は各行のリンク先です。集計源経由の行は、その集計ページ（各社の公式発表へのリンクを含む）を出典としています。件数・期間は2026年12月27日時点の公表内容で、その後の続報で変わる場合があります。</span>
+    <span>最終更新：2026-12-28</span>
   </div>
 </div>
 
@@ -3875,6 +3875,21 @@ var DATA = [
   "host": "ウェステリア特集"
  },
  {
+  "id": 898,
+  "company": "浜学園",
+  "service": "会員サイト「マイページ」",
+  "countText": "最大で約27万人分（うち約6万6千人分は氏名とログインIDを含む）",
+  "countNote": "",
+  "countNum": 270000,
+  "content": "電話番号と続柄。一部は氏名・マイページのログインID・メールアドレス・成績・支払い履歴等。外部第三者によるマイページへの不正アクセスで情報を取得。クレジットカード・口座・パスワード・住所・生年月日・学校名は含まれない",
+  "date": "2026-12-27",
+  "dateLabel": "2026-12-27",
+  "dateNote": "",
+  "period": "2026/12/24（不正アクセス・情報取得）",
+  "url": "https://www.hamagakuen.co.jp/member/press/press-39837",
+  "host": "浜学園（公式）"
+ },
+ {
   "id": 742,
   "company": "津エアポートライン",
   "service": "WEB予約サービス（委託先メイテツコム）",
@@ -4683,6 +4698,21 @@ var DATA = [
   "period": "2026/11/18（不正プログラム設置・持ち出し）",
   "url": "https://www.release.tdnet.info/inbs/140120261210594821.pdf",
   "host": "適時開示（TDnet）"
+ },
+ {
+  "id": 906,
+  "company": "マインドフリー",
+  "service": "「GEPPY」お問い合わせ関連サービス・フォーム作成機能",
+  "countText": "対象105,190名（取得確認データ166,831件、導入企業23社・67フォーム）",
+  "countNote": "",
+  "countNum": 105190,
+  "content": "氏名・フリガナ・住所・電話番号・メールアドレス・生年月日、一部フォームでSNSアカウント名・性別・年代・家族構成・職業・居住都道府県・アンケート回答・応募コース・賞品、レシート等画像244件、ギフトコード等53,220件。認証機能の脆弱性を悪用され外部データベース認証情報を取得され不正ログイン。決済情報は預かっていない。第二報で調査結果公表",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://mindfree.jp/news/98120/",
+  "host": "マインドフリー（公式）"
  },
  {
   "id": 230,
@@ -7880,6 +7910,21 @@ var DATA = [
   "host": "産経新聞"
  },
  {
+  "id": 907,
+  "company": "宝酒造",
+  "service": "宝酒造LINE公式アカウントのアンケート（マインドフリー「GEPPY」利用）",
+  "countText": "7,303名",
+  "countNote": "",
+  "countNum": 7303,
+  "content": "LINE表示名・LINEユーザーID・年齢・性別・居住都道府県・同居家族・飲酒有無・酒類等の回答。GEPPYフォーム作成機能への不正アクセスでデータ取得。氏名・住所・電話番号・メールアドレス・生年月日・決済情報・パスワードは含まれない",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14（取得）",
+  "url": "https://www.takarashuzo.co.jp/news/1188800_1999.html",
+  "host": "宝酒造（公式）"
+ },
+ {
   "id": 668,
   "company": "アドウェイズ",
   "service": "グループ利用メールサーバー",
@@ -8135,6 +8180,21 @@ var DATA = [
   "host": "日本経済新聞"
  },
  {
+  "id": 899,
+  "company": "クレディセゾン",
+  "service": "セゾンカード・UCカード（社内稼働監視システム）",
+  "countText": "トークン等5,919件、顧客識別番号1,562名ほか（漏えいの可能性。重複を含み対象者総数ではない）",
+  "countNote": "",
+  "countNum": 5919,
+  "content": "メールアドレスおよびNetアンサーID 1名、暗号化されたメールアドレス172名・住所147名・氏名4名・生年月日4名、顧客識別番号1,562名、サービスやシステムに関するトークン等5,919件、社員メールアドレス2名。内部向け監視システムの組み込みID無効化が完全でなかったため第三者が初期アクセスしログデータ等を取得。カード番号・有効期限・暗証番号・セキュリティコードの漏えいは確認されていない",
+  "date": "2026-12-27",
+  "dateLabel": "2026-12-27",
+  "dateNote": "",
+  "period": "2026/11/28初期アクセス推定、ログ取得操作2026/12/17〜12/21",
+  "url": "http://www.saisoncard.co.jp/customer-support/information/20261227/",
+  "host": "クレディセゾン（公式）"
+ },
+ {
   "id": 2,
   "company": "講談社",
   "service": "社用メール",
@@ -8268,6 +8328,21 @@ var DATA = [
   "period": "不明",
   "url": "https://innovatopia.jp/cyber-security/cyber-security-news/119067/",
   "host": "innovaTopia 9月一覧"
+ },
+ {
+  "id": 900,
+  "company": "NHK学園",
+  "service": "NHK学園高等学校・リポート管理システム",
+  "countText": "生徒4,244人・教員870人計5,114人分＋提出リポート約30万件（漏えいした可能性）",
+  "countNote": "",
+  "countNum": 5114,
+  "content": "生徒・教員の氏名、提出リポートとその得点等。リポート管理システムへの不正アクセス。住所・電話番号・生年月日・性別・メールアドレスは含まれない",
+  "date": "2026-12-27",
+  "dateLabel": "2026-12-27",
+  "dateNote": "",
+  "period": "不明（2026/12/26 23時ごろ不審アクセス検知）",
+  "url": "https://www.asahi.com/articles/ASVDW45H0VDWUCVL007M.html",
+  "host": "朝日新聞"
  },
  {
   "id": 612,
@@ -8735,6 +8810,21 @@ var DATA = [
   "host": "ウェステリア特集 ほか"
  },
  {
+  "id": 910,
+  "company": "愛知県",
+  "service": "観光プログラム販売サイト「旅ろっ！愛知」（運営管理受託：名鉄観光サービス）",
+  "countText": "最大3,407人（漏えいした可能性）",
+  "countNote": "",
+  "countNum": 3407,
+  "content": "氏名・生年月日・性別・住所・連絡先。名鉄観光サービスのWEBシステムへの第三者不正アクセス",
+  "date": "2026-12-16",
+  "dateLabel": "2026-12-16",
+  "dateNote": "",
+  "period": "不明（名鉄観光サービスへの不正アクセス2026/12/10）",
+  "url": "https://www.pref.aichi.jp/press-release/tabiro-aichi20261216.html",
+  "host": "愛知県（公式）"
+ },
+ {
   "id": 358,
   "company": "アディーレ法律事務所",
   "service": "Webサイト問い合わせフォーム（委託先イー・エム・ズィー「メール商人」経由）",
@@ -8958,6 +9048,21 @@ var DATA = [
   "period": "2026/12/11〜12/13",
   "url": "https://www.yayoi-kk.co.jp/yss/info/detail.20261218-2/",
   "host": "弥生（公式）"
+ },
+ {
+  "id": 919,
+  "company": "久原醤油",
+  "service": "「北海道くばら」キャンペーンLINE応募（マインドフリー「GEPPY」経由）",
+  "countText": "2,397名（応募3,497件、レシート等画像31件）",
+  "countNote": "",
+  "countNum": 2397,
+  "content": "LINEユーザーID・表示名、アンケート回答（性別・職業・年齢・世帯人数・家族構成・居住地域・Instagramアカウント名等）、レシート等画像（うち2件に氏名・住所）。GEPPYへの不正アクセス",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://kubarahonke.com/news/3749/",
+  "host": "久原醤油（公式）"
  },
  {
   "id": 891,
@@ -9288,6 +9393,21 @@ var DATA = [
   "period": "2026年12月3日〜5日",
   "url": "https://www.asahi.com/articles/ASVD931HGVD9UTFK012M.html?iref=ogimage_rek",
   "host": "朝日新聞"
+ },
+ {
+  "id": 926,
+  "company": "白十字",
+  "service": "LINEを使用したキャンペーン（マインドフリー「GEPPY」経由）",
+  "countText": "1,663件（ほかに個人を特定できないレシート画像5件）",
+  "countNote": "",
+  "countNum": 1663,
+  "content": "氏名・フリガナ・住所・電話番号・LINEユーザーID。GEPPYへの不正アクセス",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "不明",
+  "url": "https://www.hakujuji.co.jp/info/17099",
+  "host": "白十字（公式）"
  },
  {
   "id": 738,
@@ -9725,6 +9845,21 @@ var DATA = [
   "host": "日テレNEWS"
  },
  {
+  "id": 905,
+  "company": "フューチャーイン",
+  "service": "生成AIサービス「KeepMIRAI」",
+  "countText": "ファイル名1,000件取得、うちチャット添付ファイル401件ダウンロード",
+  "countNote": "",
+  "countNum": 1000,
+  "content": "第三者の不正アクセス。ファイル内容は確認できず、ファイル名から個人情報・機密情報を含むと推測されるファイルが数件",
+  "date": "2026-12-21",
+  "dateLabel": "2026-12-21",
+  "dateNote": "",
+  "period": "2026/12/17夜間",
+  "url": "https://www.futureinn.co.jp/news/1002014.html",
+  "host": "フューチャーイン（公式）"
+ },
+ {
   "id": 324,
   "company": "楽天証券",
   "service": "デジタル特典付き社債",
@@ -9785,6 +9920,21 @@ var DATA = [
   "host": "FNNプライムオンライン"
  },
  {
+  "id": 909,
+  "company": "東京大学",
+  "service": "研究データ基盤「データ活用社会創成プラットフォーム（mdx I）」",
+  "countText": "利用者情報888名分、個人情報454名分、認証情報53件、研究データ15件（漏洩又は漏洩した可能性）",
+  "countNote": "",
+  "countNum": 888,
+  "content": "プロジェクト管理者のユーザ名・所属プロジェクト名、氏名・メールアドレス・電話番号・所属・役職・所属先所在地、システムアクセス用認証情報、研究データ。システム脆弱性に起因する外部からの不正アクセス",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/8",
+  "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00005.html",
+  "host": "東京大学（公式）"
+ },
+ {
   "id": 645,
   "company": "Rodina",
   "service": "Teachme（スタディスト、外部サービスKARTE経由）",
@@ -9798,6 +9948,21 @@ var DATA = [
   "period": "2026/11/13未明（KARTEへの不正アクセス）",
   "url": "https://rodina.co.jp/news/20261216/",
   "host": "Rodina（公式）"
+ },
+ {
+  "id": 928,
+  "company": "井村屋",
+  "service": "「必勝祈願！あずきのチカラで応援キャンペーン」WEB応募（委託先アルファ経由）",
+  "countText": "現時点で852件（最終件数は調査中）",
+  "countNote": "",
+  "countNum": 852,
+  "content": "メールアドレスの流出が確定。サーバーには氏名・住所・電話番号・レシート画像・アンケート情報も保管されていたが最終的な流出項目・範囲は調査中。アルファのキャンペーンシステム用サーバーへの不正アクセス",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/16",
+  "url": "https://www.imuraya.co.jp/news/2026/details515",
+  "host": "井村屋（公式）"
  },
  {
   "id": 386,
@@ -9873,6 +10038,21 @@ var DATA = [
   "period": "2026/12/7夜〜12/8朝（不正アクセス）",
   "url": "https://news.yahoo.co.jp/articles/17799618904b6e32cc2adfb8a5dedbddead8bbe4",
   "host": "Yahoo!ニュース"
+ },
+ {
+  "id": 911,
+  "company": "愛知県",
+  "service": "技能五輪・アビリンピック見学支援シャトルバス予約（名鉄観光サービス再委託）",
+  "countText": "最大738名（漏えいした可能性）",
+  "countNote": "",
+  "countNum": 738,
+  "content": "氏名・電話番号・メールアドレス、駐車場利用者に限り自動車ナンバー。名鉄観光サービスのWebシステムへの第三者不正アクセス",
+  "date": "2026-12-16",
+  "dateLabel": "2026-12-16",
+  "dateNote": "",
+  "period": "不明（名鉄観光サービスへの不正アクセス2026/12/10）",
+  "url": "https://www.pref.aichi.jp/press-release/jouhourouei.html",
+  "host": "愛知県（公式）"
  },
  {
   "id": 601,
@@ -10023,6 +10203,21 @@ var DATA = [
   "period": "2026/6/2〜12/2登録分",
   "url": "https://article.auone.jp/9f676aa2-5b45-4805-ba7f-f81eb4520e0c",
   "host": "au one ニュース"
+ },
+ {
+  "id": 920,
+  "company": "協同乳業",
+  "service": "「ホームランバー」家族で楽しむワクワクプレゼント当選者（マインドフリー「GEPPY」経由）",
+  "countText": "536名",
+  "countNote": "",
+  "countNum": 536,
+  "content": "氏名・住所・電話番号・LINEユーザーID（2025年分はLINE表示名も）。GEPPYへの不正アクセス",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://www.meito.co.jp/news/20261224.html",
+  "host": "協同乳業（公式）"
  },
  {
   "id": 565,
@@ -10355,6 +10550,21 @@ var DATA = [
   "host": "日テレNEWS"
  },
  {
+  "id": 916,
+  "company": "はせがわ",
+  "service": "メール配信サービス「repica（現：アララメッセージ）」（委託先アララ）",
+  "countText": "メールアドレス305件で確定",
+  "countNote": "",
+  "countNum": 305,
+  "content": "配信メールに含まれるメールアドレスのみ漏えい。アララのサーバー脆弱性を悪用された不正アクセス。第一報2026-11-04、確報2026-12-25",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "対象メール配信2026/10/10〜10/31",
+  "url": "https://www.release.tdnet.info/inbs/140120261225503569.pdf",
+  "host": "適時開示（TDnet）"
+ },
+ {
   "id": 773,
   "company": "大阪市立美術館（大阪市博物館機構）",
   "service": "館蔵寄託品リスト",
@@ -10685,6 +10895,21 @@ var DATA = [
   "host": "BigGo ファイナンス"
  },
  {
+  "id": 912,
+  "company": "九州フィナンシャルグループ",
+  "service": "「KFGグループアルムナイ・キャリア登録」（TalentX「MyTalent CRM」）",
+  "countText": "178名",
+  "countNote": "",
+  "countNum": 178,
+  "content": "氏名・メールアドレス・電話番号・生年月日・職務経歴等。MyTalent CRMへの第三者不正アクセス",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "不明（TalentXが2026/12/20不正アクセス確認）",
+  "url": "https://www.kyushu-fg.co.jp/cmn_sorry/pdf/News1225_2.pdf",
+  "host": "九州フィナンシャルグループ（公式）"
+ },
+ {
   "id": 774,
   "company": "八王子市",
   "service": "MICEファムトリップ事業（京王観光委託）",
@@ -10788,6 +11013,21 @@ var DATA = [
   "period": "不明",
   "url": "https://news.ntv.co.jp/n/rab/category/society/ra7b9cf23063784a27bf2815f1932bfe4a",
   "host": "日テレNEWS"
+ },
+ {
+  "id": 904,
+  "company": "BuySell（バイセル）",
+  "service": "旧レクストホールディングス・REGATE・日晃堂の人事労務管理クラウドサービス",
+  "countText": "144名（連絡先不明の従業員・退職者。うち1名は口座情報・基礎年金番号・雇用保険被保険者番号も含む）",
+  "countNote": "",
+  "countNum": 144,
+  "content": "氏名・生年月日・性別・住所・電話番号・会社メールアドレス・従業員番号・所属・役職・勤務地・入社日・在籍状況等。吸収合併後も無効化されず残っていたシステム連携用認証情報を使った第三者の不正アクセス",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "不明（不正アクセス2026/12/12）",
+  "url": "https://buysell-technologies.com/announcement/202612255610/",
+  "host": "BuySell Technologies（公式）"
  },
  {
   "id": 25,
@@ -10895,6 +11135,21 @@ var DATA = [
   "host": "ウェステリア特集"
  },
  {
+  "id": 913,
+  "company": "メンバーズ",
+  "service": "キャリア採用（TalentX「MyTalent CRM」）",
+  "countText": "100名（精査中で今後変動する可能性あり）",
+  "countNote": "",
+  "countNum": 100,
+  "content": "氏名・メールアドレス・電話番号・生年月日・性別・在籍企業名・学歴・処遇に関する情報等。MyTalent CRMへの第三者不正アクセス",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "不明",
+  "url": "https://www.members.co.jp/company/news/2026/1225",
+  "host": "メンバーズ（公式）"
+ },
+ {
   "id": 319,
   "company": "テリロジーHD",
   "service": "CloudTriage（テリロジーサービスウェア）",
@@ -10998,6 +11253,21 @@ var DATA = [
   "period": "不明（2025/10〜11に約10日間掲載）",
   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83791",
   "host": "NHKニュース"
+ },
+ {
+  "id": 917,
+  "company": "長崎大学",
+  "service": "NTT西日本「証明書発行サービス」",
+  "countText": "81人",
+  "countNote": "",
+  "countNum": 81,
+  "content": "発行済み証明書（在学証明書・卒業証明書・成績証明書等）のPDFファイルの一部が外部漏洩。証明書発行サービスへの第三者不正アクセス。第二報",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "不明（NTT西日本が2026/12/10不審記録発見）",
+  "url": "https://www.nagasaki-u.ac.jp/ja/news/news5209.html",
+  "host": "長崎大学（公式）"
  },
  {
   "id": 160,
@@ -11240,6 +11510,21 @@ var DATA = [
   "host": "日本経済新聞"
  },
  {
+  "id": 901,
+  "company": "MBS",
+  "service": "番組宣伝システム「よんチャンネル」",
+  "countText": "関係者32人分（漏えいした可能性が高い）",
+  "countNote": "",
+  "countNum": 32,
+  "content": "システム利用関係者の氏名・メールアドレス・会社名等。海外からの不正アクセス。視聴者の個人情報は登録されていない",
+  "date": "2026-12-27",
+  "dateLabel": "2026-12-27",
+  "dateNote": "",
+  "period": "不明（12/23運用中止・遮断、12/25海外からの不正アクセス確認）",
+  "url": "https://newsdig.tbs.co.jp/articles/mbs/3186995",
+  "host": "TBS NEWS DIG"
+ },
+ {
   "id": 686,
   "company": "幼児活動研究会",
   "service": "ホームページ（お問い合わせフォーム）",
@@ -11465,6 +11750,21 @@ var DATA = [
   "host": "スターツ出版（公式）"
  },
  {
+  "id": 914,
+  "company": "秀英予備校",
+  "service": "映像学習システム関連サーバー（委託先デジタル・ナレッジ管理）",
+  "countText": "9名",
+  "countNote": "",
+  "countNum": 9,
+  "content": "会員番号（ログインID）・氏名・電話番号・性別。第三者不正アクセスにより個人情報を含むデータが外部送信されたことをログ調査で確認",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/20（外部送信）",
+  "url": "https://www.release.tdnet.info/inbs/140120261225503498.pdf",
+  "host": "適時開示（TDnet）"
+ },
+ {
   "id": 637,
   "company": "忍者ツールズ",
   "service": "忍者ブログ",
@@ -11538,6 +11838,21 @@ var DATA = [
   "period": "不正アクセス 2026/12/8〜12/9",
   "url": "https://www.sankei.com/article/20261212-SYI44H4CIZJX3KSLJB4SDVRYME/",
   "host": "産経新聞"
+ },
+ {
+  "id": 902,
+  "company": "フジ医療器",
+  "service": "フジ医療器オンラインショップ",
+  "countText": "対象のお客様4名（漏えい確認）",
+  "countNote": "",
+  "countNum": 4,
+  "content": "氏名・フリガナ・郵便番号・住所・電話番号・メールアドレス・生年月日・性別・職業・ログインパスワード（暗号化状態）・購入履歴・注文情報・問い合わせ内容・配送先情報等。外部委託先管理サーバーへの不正アクセスを起点にオンラインショップサーバーへも不正アクセス",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/21（オンラインショップサーバーへの不正アクセス）",
+  "url": "https://www.fujiiryoki.co.jp/company/news/news1/i268.html",
+  "host": "フジ医療器（公式）"
  },
  {
   "id": 566,
@@ -14013,6 +14328,156 @@ var DATA = [
   "period": "攻撃リクエスト期間2026/12/9〜12/14、実際の漏洩有無・期間は不明",
   "url": "https://www.release.tdnet.info/inbs/140120261225504099.pdf",
   "host": "適時開示（TDnet）"
+ },
+ {
+  "id": 903,
+  "company": "奈良中央三菱自動車販売",
+  "service": "社員メールアカウント",
+  "countText": "件数未公表",
+  "countNote": "",
+  "countNum": 0,
+  "content": "顧客氏名・電話番号・住所・メールアドレス・車両情報（車名・車台番号・登録番号・点検時期）を含む過去メールが閲覧・ダウンロードされ外部流出。第三者の不正アクセス。金融機関口座・クレジットカード等の決済情報は含まれない",
+  "date": "2026-12-15",
+  "dateLabel": "2026-12-15",
+  "dateNote": "",
+  "period": "2026/7/29〜10/20",
+  "url": "https://narachuo-mitsubishi.com/9343/",
+  "host": "奈良中央三菱自動車販売（公式）"
+ },
+ {
+  "id": 908,
+  "company": "サッポロビール",
+  "service": "キャンペーン事務局委託先アルファのキャンペーンシステム",
+  "countText": "件数未公表（精査中）",
+  "countNote": "",
+  "countNum": 0,
+  "content": "氏名・ふりがな・郵便番号・住所・電話番号・メールアドレス。委託先アルファのシステムへの第三者不正アクセス（「SORACHI1984と相性抜群の4種のおつまみプレゼント」「スタートレインデザイン缶 発売記念キャンペーン」応募者）",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "不明（不正アクセス判明2026/12/16）",
+  "url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html",
+  "host": "サッポロビール（公式）"
+ },
+ {
+  "id": 915,
+  "company": "NPB（日本野球機構）",
+  "service": "NPBオフィシャルオンラインショップ配送（佐川急便「お荷物問い合わせサービス」経由）",
+  "countText": "件数未公表",
+  "countNote": "",
+  "countNum": 0,
+  "content": "お届け先の氏名・住所・電話番号が流出した可能性。佐川急便への第三者不正アクセス。クレジットカード情報・パスワードは含まれない",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "対象荷物2026/6/21〜9/30発送分",
+  "url": "https://npb.jp/news/detail/20261225_01.html",
+  "host": "日本野球機構（公式）"
+ },
+ {
+  "id": 918,
+  "company": "オオゼキ",
+  "service": "「劇団四季キャンペーン」事務局（委託先アルファ）",
+  "countText": "件数未公表（調査中）",
+  "countNote": "",
+  "countNum": 0,
+  "content": "事務局運営委託先アルファのシステムへの不正アクセス。対象と判明した顧客には個別連絡",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "不明（アルファへの不正アクセス2026/12/16）",
+  "url": "https://www.ozeki-net.co.jp/news/20261224-2444/",
+  "host": "オオゼキ（公式）"
+ },
+ {
+  "id": 921,
+  "company": "ウェルファムフーズ",
+  "service": "「森林どりLINEアンケートキャンペーン」（マインドフリー「GEPPY」経由）",
+  "countText": "件数未公表",
+  "countNote": "",
+  "countNum": 0,
+  "content": "LINE表示名・ユーザーID、アンケート回答（世帯構成・都道府県・性別・職業・年代等。氏名・住所・電話番号は含まず）。GEPPYへの不正アクセス",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://shinrindori.jp/news/2612",
+  "host": "ウェルファムフーズ（公式）"
+ },
+ {
+  "id": 922,
+  "company": "EYEVAN",
+  "service": "宝塚歌劇雪組貸切公演チケットプレゼントキャンペーン配送先登録（マインドフリー「GEPPY」経由）",
+  "countText": "件数未公表",
+  "countNote": "",
+  "countNum": 0,
+  "content": "氏名・フリガナ・住所・電話番号・メールアドレス・生年月日・性別・LINEユーザーID・表示名。GEPPYへの不正アクセス",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://eyevan.com/release/20261225-notice.html",
+  "host": "EYEVAN（公式）"
+ },
+ {
+  "id": 923,
+  "company": "シースタイル",
+  "service": "LABO AROOM・TAILORキャンペーン（マインドフリー「GEPPY」経由）",
+  "countText": "人数未公表（取得を確認した応募画像11件）",
+  "countNote": "",
+  "countNum": 0,
+  "content": "氏名・住所・電話番号・応募内容・応募画像・LINEユーザーID・表示名。GEPPYフォーム作成機能の認証機能の脆弱性を悪用し外部データベースのアカウント情報を取得",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://she-style.com/news/2026/news_20261224.html",
+  "host": "シースタイル（公式）"
+ },
+ {
+  "id": 924,
+  "company": "ダリヤ",
+  "service": "サロン ド プロ ドレッシーカラートリートメント無料お試しキャンペーン（マインドフリー「GEPPY」経由）",
+  "countText": "件数未公表",
+  "countNote": "",
+  "countNum": 0,
+  "content": "氏名・フリガナ・住所・電話番号・メールアドレス・生年月日、アンケート回答、LINEユーザーID・表示名。GEPPYへの不正アクセス",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://www.dariyacosme.com/news/2362",
+  "host": "ダリヤ（公式）"
+ },
+ {
+  "id": 925,
+  "company": "日本盛",
+  "service": "LINE応募形式キャンペーン（マインドフリー「GEPPY」経由）",
+  "countText": "件数未公表",
+  "countNote": "",
+  "countNum": 0,
+  "content": "氏名・フリガナ・住所・メールアドレス・電話番号・生年月日・性別、Instagramアカウント名・応募内容・レシート等画像・LINEユーザーID・表示名（一部）。GEPPYフォーム作成機能の認証機能の脆弱性を悪用",
+  "date": "2026-12-24",
+  "dateLabel": "2026-12-24",
+  "dateNote": "",
+  "period": "2026/12/13〜12/14",
+  "url": "https://nihonsakari.co.jp/news/p/261224",
+  "host": "日本盛（公式）"
+ },
+ {
+  "id": 927,
+  "company": "福助",
+  "service": "「靴下総力祭」ほかキャンペーン（マインドフリー「GEPPY」経由）",
+  "countText": "件数未公表",
+  "countNote": "",
+  "countNum": 0,
+  "content": "マインドフリーのシステムへの不正アクセスで情報の一部が取得された。決済情報は含まれない",
+  "date": "2026-12-25",
+  "dateLabel": "2026-12-25",
+  "dateNote": "",
+  "period": "不明",
+  "url": "https://fukuske.co.jp/topics/20261225_1681",
+  "host": "福助（公式）"
  }
 ];;;;
 
